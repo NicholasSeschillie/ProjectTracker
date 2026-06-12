@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"systemMessage\": \"Reminder: if code changes were made this session, make sure README.md has been updated to reflect them.\"}'"
+          }
+        ]
+      }
+    ]
+  }
+}
